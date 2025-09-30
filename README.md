@@ -1,6 +1,6 @@
-# Computer-system-design
+# System-design
 
-A comprehensive guide covering the fundamental concepts and components of Computer system design for building scalable, reliable, and efficient distributed systems.
+A comprehensive guide covering the fundamental concepts and components of system design for building scalable, reliable, and efficient distributed systems.
 
 ## Table of Contents
 1.  [Core Principles of System Design](#1-core-principles-of-system-design)
